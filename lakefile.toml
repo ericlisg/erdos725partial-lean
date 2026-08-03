@@ -1,4 +1,4 @@
-name = "latin_rectangles_formalization"
+name = "LatinRectangles"
 version = "0.1.0"
 defaultTargets = ["LatinRectangles"]
 
