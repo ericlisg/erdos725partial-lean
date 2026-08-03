@@ -14,13 +14,17 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: leanprover/lean-action@v1
         with:
           build: true
           build-args: "--wfail"
-          nanoda: true
-          nanoda-allow-sorry: false
+          leanchecker: true
+      - name: Reject proof placeholders and custom trust escapes
+        run: >-
+          ! rg -n
+          '\b(sorry|admit|native_decide|implemented_by)\b|debug\.skipKernelTC'
+          LatinRectangles.lean LatinRectangles TrustAudit.lean
       - name: Compile trust-boundary audit
         run: >-
           lake env lean

@@ -163,9 +163,9 @@ lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false \
   -DwarningAsError=true TrustAudit.lean
 ```
 
-The GitHub Actions workflow performs the same build, compiles the trust audit
-under this strict policy, and also runs an independent Nanoda check with
-`sorry` disallowed.
+The GitHub Actions workflow performs the same build, rejects proof
+placeholders and custom trust escapes, compiles the trust audit under this
+strict policy, and runs the external Lean environment checker.
 
 ## Module map
 
