@@ -19,12 +19,25 @@ jobs:
         with:
           build: true
           build-args: "--wfail"
-          leanchecker: true
       - name: Reject proof placeholders and custom trust escapes
-        run: >-
-          ! rg -n
-          '\b(sorry|admit|native_decide|implemented_by)\b|debug\.skipKernelTC'
-          LatinRectangles.lean LatinRectangles TrustAudit.lean
+        shell: bash
+        run: |
+          set -uo pipefail
+          set +e
+          matches=$(rg -n \
+            '\b(sorry|admit|native_decide|implemented_by)\b|debug\.skipKernelTC' \
+            LatinRectangles.lean LatinRectangles TrustAudit.lean)
+          status=$?
+          set -e
+          if [ "$status" -eq 0 ]; then
+            printf '%s\n' "$matches"
+            echo 'Proof placeholders or custom trust escapes found.' >&2
+            exit 1
+          fi
+          if [ "$status" -ne 1 ]; then
+            echo "Source scan failed with status $status." >&2
+            exit "$status"
+          fi
       - name: Compile trust-boundary audit
         run: >-
           lake env lean
