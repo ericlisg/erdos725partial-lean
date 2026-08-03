@@ -24,8 +24,8 @@ jobs:
         run: |
           set -uo pipefail
           set +e
-          matches=$(rg -n \
-            '\b(sorry|admit|native_decide|implemented_by)\b|debug\.skipKernelTC' \
+          matches=$(grep -RInE \
+            '(^|[^[:alnum:]_])(sorry|admit|native_decide|implemented_by)([^[:alnum:]_]|$)|debug[.]skipKernelTC' \
             LatinRectangles.lean LatinRectangles TrustAudit.lean)
           status=$?
           set -e
