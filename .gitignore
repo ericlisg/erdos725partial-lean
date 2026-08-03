@@ -1,0 +1,10 @@
+/.lake/
+/build/
+/lean_packages/
+*.olean
+*.ilean
+*.c
+*.o
+*.trace
+*.log
+.DS_Store

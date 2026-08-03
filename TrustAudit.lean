@@ -1,0 +1,91 @@
+import LatinRectangles
+
+/-!
+# Trust-boundary audit
+
+Compile this file to report the axioms used by the principal exported
+theorems and paper-facing computations.
+-/
+
+-- Headline permanent and enumeration endpoints.
+#print axioms LatinRectangles.exists_threshold_small_line_log_permanent
+#print axioms LatinRectangles.pointwise_residual_permanent
+#print axioms LatinRectangles.one_row_extension_rigidity
+#print axioms LatinRectangles.one_row_extension_ratio
+#print axioms LatinRectangles.one_row_extension_ratio_formula
+#print axioms LatinRectangles.uniform_refined_log_bound
+#print axioms LatinRectangles.uniform_coarse_log_rate
+#print axioms LatinRectangles.uniform_refined_relative_rate
+#print axioms LatinRectangles.uniform_coarse_relative_rate
+#print axioms LatinRectangles.coarse_pointwise_asymptotic_of_sublinear
+#print axioms LatinRectangles.main_theorem
+
+-- Sharp partition-weight endpoints.
+#print axioms LatinRectangles.restrictedFinpartitionMobiusWeight_le_sharp
+#print axioms LatinRectangles.onePartitionMobiusWeight_le_sharp
+#print axioms LatinRectangles.normalized_onePartitionMobiusWeight_mul_le_sharp
+#print axioms LatinRectangles.normalized_partitionPairMobiusWeight_le_sharp
+
+-- Literal positive-excess endpoints.
+#print axioms LatinRectangles.connectedPartitionAbsoluteContribution_le_sharp
+#print axioms LatinRectangles.connectedPartitionAbsoluteContribution_le_paperFixedRG
+#print axioms LatinRectangles.paperExcessOneContribution_le
+#print axioms LatinRectangles.paperHigherExcessContribution_le
+#print axioms LatinRectangles.paperHigherExcessContribution_isLittleO
+
+-- Literal adaptive-cutoff endpoints.
+#print axioms LatinRectangles.tendsto_truncationRatio_zero_of_sublinear
+#print axioms LatinRectangles.tendsto_adaptiveTruncationOrder_pow_nine_div
+#print axioms LatinRectangles.tendsto_adaptiveTruncationOrder_pow_three_div
+#print axioms LatinRectangles.eventually_valid_adaptiveTruncationParameters
+#print axioms LatinRectangles.eventually_theta_le_one_sixteenth_adaptive
+#print axioms LatinRectangles.eventually_paperExcessOneContribution_adaptive_le
+#print axioms LatinRectangles.paperHigherExcessContribution_adaptive_isLittleO
+#print axioms LatinRectangles.eventually_absoluteMatchingClusterTail_adaptive_le
+#print axioms LatinRectangles.eventually_permanentCycleTail_adaptive_le
+
+-- Paper-facing variance, moment, and remainder endpoints.
+#print axioms LatinRectangles.codegree_variance_le
+#print axioms LatinRectangles.average_trace_gram_sq_fixed_pair_blocker
+#print axioms LatinRectangles.average_trace_gram_sq_le_four_mul
+#print axioms LatinRectangles.average_trace_gram_sq_le_four_mul_all
+#print axioms LatinRectangles.determinantRemainder_pointwise_le_eight_mul_cube
+#print axioms LatinRectangles.average_determinantRemainder_le_eight_mul_sq
+
+-- Fixed-height endpoints through height two.
+#print axioms LatinRectangles.rectangleCount_zero_eq_refinedNormalization
+#print axioms LatinRectangles.rectangleCount_one_eq_refinedNormalization
+#print axioms LatinRectangles.rectangleCount_two
+#print axioms LatinRectangles.log_rectangleCount_two_div_refined_eq_paper_expansion
+
+-- Exact height-three identity and certified computation endpoints.
+#print axioms LatinRectangles.rectangleCount_three_eq_factorial_mul_sum_permanent
+#print axioms LatinRectangles.permanent_eq_permanentRyser
+#print axioms LatinRectangles.intCast_heightThreeReducedCount_eq_ryser
+#print axioms LatinRectangles.heightThreeRowSumFast_eq
+#print axioms LatinRectangles.permanentHeightThreeRyserFast_eq
+#print axioms LatinRectangles.heightThreeReducedCountRyserFast_eq
+#print axioms LatinRectangles.cycleType_heightThreeCycleTypeRepresentative
+#print axioms LatinRectangles.heightThreeDerangement_partition_parts
+#print axioms LatinRectangles.permanent_heightThreeForbiddenMatrix_eq_of_conjugate
+#print axioms LatinRectangles.permanentHeightThreeRyserFast_eq_of_cycleType_eq
+#print axioms LatinRectangles.card_heightThreeDerangementPartition_fiber
+#print axioms LatinRectangles.heightThreeReducedCountRyserFast_eq_cycleTypes
+#print axioms LatinRectangles.heightThreeReducedCountRyser_three
+#print axioms LatinRectangles.heightThreeReducedCountRyser_four
+#print axioms LatinRectangles.heightThreeReducedCountRyser_five
+#print axioms LatinRectangles.heightThreeReducedCountRyser_six
+#print axioms LatinRectangles.heightThreeReducedCountRyser_seven
+#print axioms LatinRectangles.heightThreeReducedCountRyser_eight
+#print axioms LatinRectangles.heightThreeReducedCount_three
+#print axioms LatinRectangles.heightThreeReducedCount_four
+#print axioms LatinRectangles.heightThreeReducedCount_five
+#print axioms LatinRectangles.heightThreeReducedCount_six
+#print axioms LatinRectangles.heightThreeReducedCount_seven
+#print axioms LatinRectangles.heightThreeReducedCount_eight
+#print axioms LatinRectangles.rectangleCount_three_three
+#print axioms LatinRectangles.rectangleCount_three_four
+#print axioms LatinRectangles.rectangleCount_three_five
+#print axioms LatinRectangles.rectangleCount_three_six
+#print axioms LatinRectangles.rectangleCount_three_seven
+#print axioms LatinRectangles.rectangleCount_three_eight
